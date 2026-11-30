@@ -35,3 +35,9 @@ We use three questions at the receiving end. First, who unloads the truck, and w
 Match technical evidence to the item on the bill of materials. The SGS fire classification concerns the tested acoustic panel. UL file E185137 concerns specified North American cord components, and Intertek control 523320 concerns the USB receptacle. A procurement team can ask for the relevant part number, destination voltage and installation drawing together. That lets its electrician review the actual proposed build while the commercial team compares freight and furniture.
 
 MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice comparison](https://www.mobilex-pod.com/2026/11/27/framery-hushoffice-alternatives-office-pod-prices/) and [Zenbooth and TalkBox comparison](https://www.mobilex-pod.com/2026/11/27/zenbooth-talkbox-alternatives-office-booth-prices/) identify the reference models and price sources. The [component evidence summary](https://www.mobilex-pod.com/factory-quality/#component-evidence) gives the report identifiers. Keep all three with the quote sheet so the person approving the budget can reproduce the comparison.
+
+## 2026 Fire Approval, Institutional Lactation & Europe/UK Pricing Guides
+
+- [Office pod fire sprinklers and landlord approval](https://www.mobilex-pod.com/2026/11/30/office-pod-fire-sprinkler-landlord-approval-guide/)
+- [Hospital, airport and university lactation pod buying guide](https://www.mobilex-pod.com/2026/11/30/hospital-airport-university-lactation-pod-buying-guide/)
+- [Europe and UK office pod alternatives and factory-direct prices](https://www.mobilex-pod.com/2026/11/30/mute-silentlab-framery-alternatives-europe-uk-office-pod-prices/)
