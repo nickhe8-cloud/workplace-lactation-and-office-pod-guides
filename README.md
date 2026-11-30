@@ -1,0 +1,37 @@
+# Workplace lactation rooms and office pods
+
+Two printable field guides from MobileX POD for facilities teams preparing a room or comparing delivered booth quotations.
+
+| Guide | When to use it |
+| --- | --- |
+| [US pumping-room acceptance checklist (PDF)](guides/E1-checklist.pdf) | Walk the route on the intended shift, test the occupied door and sightlines, then name an owner for each open item. |
+| [Office pod buyer quick guide (PDF)](guides/mobilex-office-pods-buyer-quick-guide.pdf) | Compare capacity and configurations, then request freight, carry-in and assembly as separate lines for the site. |
+
+
+## A pumping room that works on the late shift
+
+At 8 p.m., a meeting has run over, reception has closed and the employee who keeps the spare key has gone home. Could someone starting a pumping break still get into a private room? That question is a better place to start a facilities budget than a catalog. The least expensive workable option may already be on the floor plan.
+
+Under the federal PUMP Act, most employees covered by the FLSA have a right to reasonable break time each time they need to express milk for one year after a child's birth. The employer must provide a space other than a bathroom, shielded from view and free from intrusion. A room can serve another purpose between breaks if it is available when needed. An employer with fewer than 50 employees must demonstrate undue hardship to claim the small-employer exemption. Check applicable state rules before signing off the fixture list. [U.S. Department of Labor guidance](https://www.dol.gov/agencies/whd/fact-sheets/73-flsa-break-time-nursing-mothers)
+
+Give an employee and a facilities colleague ten minutes for a walkthrough. Have one person sit with a pump and bag while the other approaches the door. Look through the glass from both ends of the corridor. Check whether someone can interrupt the session with a normal door handle or a calendar booking. Reach for the outlet from the chair. Follow the actual route to handwashing and milk storage. Write down who can fix each failed check and who covers the room on the next shift.
+
+Now price the smallest change that passes. For an existing room, obtain separate lines for the lock, privacy treatment, seating, power and any plumbing. An electrician's site visit or a landlord's restriction can change which room makes sense. For a standalone enclosure, measure the receiving door and elevator first. If a sink uses removable tanks, name the person who refills the clean tank and empties the waste tank, including weekends.
+
+Our November 27 New York budget for one Compact room to ZIP 10001 was about USD 6,950. The arithmetic was USD 4,500 ex works plus about USD 2,450 for duty-paid delivery logistics. Carry-in, assembly and connections need their own prices. Mamava's published Solo catalog lists USD 12,000 MSRP. Give both suppliers the same address, delivery point and installation scope before putting the figures in adjacent spreadsheet cells.
+
+Hand the room over with the [one-page HR checklist](https://www.mobilex-pod.com/wp-content/uploads/2026/11/E1-checklist.pdf). Keep the completed copy with the shift manager and schedule a repeat check when a team moves floors. MobileX POD supplies the Compact used in this example. Our [requirements and cost guide](https://www.mobilex-pod.com/2026/11/27/pump-act-lactation-room-requirements-cost/) and [configuration comparison](https://www.mobilex-pod.com/2026/11/27/mamava-alternative-lactation-pod-cost/) set out the assumptions behind the figures.
+
+## Ten office booths to New York: how to compare three different price tags
+
+Ask three suppliers for a one-person booth and you may get three perfectly accurate prices for three different purchases. One buys a booth at the factory gate. One buys a booth delivered to your building. The third may include a different desk or omit the chair you expect to see in the photograph. A comparison becomes useful when a receiving manager can point to the place where each quoted job ends.
+
+Here is our working example from November 27, 2026. Ten MobileX MP1 booths at USD 1,380 ex works came to USD 13,800 for the products. Estimated duty-paid logistics to the agreed New York destination added USD 8,380 for the shipment, or roughly USD 838 per booth. That brought the budget to USD 22,180 in total and USD 2,218 per unit. The ten-unit freight allocation belongs to that shipment. A buyer ordering one unit should request a fresh calculation for that quantity, ZIP code and delivery arrangement.
+
+For another point of reference, Zenbooth listed its Solo from USD 5,490 in the US price check used for our November comparison. Framery's One Compact Base started at USD 9,690, with delivery, installation and the height-adjustable chair outside that figure. Those published prices are useful starting points for a shortlist. To compare installed cost, give each vendor the same list of hardware and site services and ask them to mark every inclusion.
+
+We use three questions at the receiving end. First, who unloads the truck, and which entrance can that truck reach? Second, will the largest packed panel make it around the tightest turn on the way to the installation floor? Third, who assembles the booth, connects power and signs off the door seal and ventilation? Writing a name beside each job prevents both gaps in the estimate and paying twice for the same service.
+
+Match technical evidence to the item on the bill of materials. The SGS fire classification concerns the tested acoustic panel. UL file E185137 concerns specified North American cord components, and Intertek control 523320 concerns the USB receptacle. A procurement team can ask for the relevant part number, destination voltage and installation drawing together. That lets its electrician review the actual proposed build while the commercial team compares freight and furniture.
+
+MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice comparison](https://www.mobilex-pod.com/2026/11/27/framery-hushoffice-alternatives-office-pod-prices/) and [Zenbooth and TalkBox comparison](https://www.mobilex-pod.com/2026/11/27/zenbooth-talkbox-alternatives-office-booth-prices/) identify the reference models and price sources. The [component evidence summary](https://www.mobilex-pod.com/factory-quality/#component-evidence) gives the report identifiers. Keep all three with the quote sheet so the person approving the budget can reproduce the comparison.
