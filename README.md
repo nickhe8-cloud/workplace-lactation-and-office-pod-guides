@@ -45,3 +45,7 @@ MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice co
 ## Distributor and dealer planning
 
 [Office pod distributor and dealer guide](https://www.mobilex-pod.com/2026/12/01/office-pod-distributor-dealer-margin-40hq-odm-guide/) — Compare factory EXW prices, plan mixed 40HQ loads, and specify ODM finishes and spare parts for the first shipment.
+
+## Office pod acoustics
+
+[Office pod door-close audio and speech privacy guide](https://www.mobilex-pod.com/2026/12/01/are-office-pods-actually-soundproof-real-audio-guide/) — Hear the MP2 door close, see how the seal fits, and compare the effect of background noise and desk placement on speech privacy.
