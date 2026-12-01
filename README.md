@@ -41,3 +41,7 @@ MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice co
 - [Office pod fire sprinklers and landlord approval](https://www.mobilex-pod.com/2026/11/30/office-pod-fire-sprinkler-landlord-approval-guide/)
 - [Hospital, airport and university lactation pod buying guide](https://www.mobilex-pod.com/2026/11/30/hospital-airport-university-lactation-pod-buying-guide/)
 - [Europe and UK office pod alternatives and factory-direct prices](https://www.mobilex-pod.com/2026/11/30/mute-silentlab-framery-alternatives-europe-uk-office-pod-prices/)
+
+## Distributor and dealer planning
+
+[Office pod distributor and dealer guide](https://www.mobilex-pod.com/2026/12/01/office-pod-distributor-dealer-margin-40hq-odm-guide/) — Compare factory EXW prices, plan mixed 40HQ loads, and specify ODM finishes and spare parts for the first shipment.
