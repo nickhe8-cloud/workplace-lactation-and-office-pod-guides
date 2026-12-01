@@ -83,3 +83,9 @@ For coworking operators, the [phone booth ROI and payback guide](https://www.mob
 - [MobileX POD Italia](https://www.mobilex-pod.com/it/)
 - [Italian office booth specifications and factory prices](https://www.mobilex-pod.com/it/cabina-acustica-ufficio/)
 - [Arabic office and lactation pod guide for the Middle East](https://www.mobilex-pod.com/ar/)
+
+## Workplace lactation pods in Poland, the Netherlands and Italy
+
+- [Polish lactation pod guide](https://www.mobilex-pod.com/pl/kabina-do-karmienia/)
+- [Dutch lactation pod guide](https://www.mobilex-pod.com/nl/kolfruimte-cabine/)
+- [Italian lactation pod guide](https://www.mobilex-pod.com/it/cabina-allattamento/)
