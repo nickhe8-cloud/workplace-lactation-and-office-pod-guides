@@ -59,3 +59,9 @@ MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice co
 - [Printable landlord and fire-sprinkler submittal checklist (PDF)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/office-pod-landlord-approval-checklist.pdf) · [Repository copy](guides/office-pod-landlord-approval-checklist.pdf)
 - [Cabines acoustiques de bureau : prix usine et prises françaises](https://www.mobilex-pod.com/fr/cabine-acoustique-bureau/)
 - [Schallschutzkabinen fürs Büro: Werkspreise und Schuko-Anschluss](https://www.mobilex-pod.com/de/schallschutzkabine-buero/)
+
+## Deutsch und Español
+
+- [Stillkabinen und mobile Stillräume für DACH](https://www.mobilex-pod.com/de/stillkabine-stillraum/)
+- [MobileX POD en español](https://www.mobilex-pod.com/es/)
+- [Cabinas acústicas de oficina para España y LATAM](https://www.mobilex-pod.com/es/cabina-acustica-oficina/)
