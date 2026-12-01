@@ -65,3 +65,5 @@ MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice co
 - [Stillkabinen und mobile Stillräume für DACH](https://www.mobilex-pod.com/de/stillkabine-stillraum/)
 - [MobileX POD en español](https://www.mobilex-pod.com/es/)
 - [Cabinas acústicas de oficina para España y LATAM](https://www.mobilex-pod.com/es/cabina-acustica-oficina/)
+
+Use the [lactation room and pod planner](https://www.mobilex-pod.com/lactation-pod-planner/) to compare accessible layouts, sink options and equipment budgets for your venue.
