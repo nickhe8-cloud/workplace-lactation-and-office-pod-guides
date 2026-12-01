@@ -67,3 +67,5 @@ MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice co
 - [Cabinas acústicas de oficina para España y LATAM](https://www.mobilex-pod.com/es/cabina-acustica-oficina/)
 
 Use the [lactation room and pod planner](https://www.mobilex-pod.com/lactation-pod-planner/) to compare accessible layouts, sink options and equipment budgets for your venue.
+
+For coworking operators, the [phone booth ROI and payback guide](https://www.mobilex-pod.com/2026/12/01/coworking-space-phone-booth-roi-payback-guide/) models ten delivered booths against recovered meeting-room hours and member retention.
