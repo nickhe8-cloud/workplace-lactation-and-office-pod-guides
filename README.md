@@ -69,3 +69,11 @@ MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice co
 Use the [lactation room and pod planner](https://www.mobilex-pod.com/lactation-pod-planner/) to compare accessible layouts, sink options and equipment budgets for your venue.
 
 For coworking operators, the [phone booth ROI and payback guide](https://www.mobilex-pod.com/2026/12/01/coworking-space-phone-booth-roi-payback-guide/) models ten delivered booths against recovered meeting-room hours and member retention.
+
+## Spanish, Polish and Dutch buying resources
+
+- [Spanish lactation pod guide](https://www.mobilex-pod.com/es/cabina-lactancia/)
+- [MobileX POD Polska](https://www.mobilex-pod.com/pl/)
+- [Polish office booth specifications and prices](https://www.mobilex-pod.com/pl/kabina-akustyczna-biurowa/)
+- [MobileX POD Nederland](https://www.mobilex-pod.com/nl/)
+- [Dutch office booth specifications and prices](https://www.mobilex-pod.com/nl/belcel-kantoor/)
