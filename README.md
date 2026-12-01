@@ -49,3 +49,7 @@ MobileX POD manufactures the MP1 in this example. Our [Framery and Hushoffice co
 ## Office pod acoustics
 
 [Office pod door-close audio and speech privacy guide](https://www.mobilex-pod.com/2026/12/01/are-office-pods-actually-soundproof-real-audio-guide/) — Hear the MP2 door close, see how the seal fits, and compare the effect of background noise and desk placement on speech privacy.
+
+## Interactive planning tool
+
+[Office pod and 40HQ cost calculator](https://www.mobilex-pod.com/office-pod-cost-calculator/) — Compare mixed-model EXW totals, container fill and floor area.
