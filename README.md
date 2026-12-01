@@ -89,3 +89,5 @@ For coworking operators, the [phone booth ROI and payback guide](https://www.mob
 - [Polish lactation pod guide](https://www.mobilex-pod.com/pl/kabina-do-karmienia/)
 - [Dutch lactation pod guide](https://www.mobilex-pod.com/nl/kolfruimte-cabine/)
 - [Italian lactation pod guide](https://www.mobilex-pod.com/it/cabina-allattamento/)
+
+Compare the five-year cost of four enclosed rooms in the [office pod vs. drywall lease-exit guide](https://www.mobilex-pod.com/2026/12/01/office-pod-vs-drywall-buildout-cost-lease-roi-guide/). The [one-page CFO decision sheet (PDF)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/office-pod-vs-drywall-cfo-comparison.pdf) itemizes hardware, delivery, installation and end-of-lease costs.
