@@ -59,3 +59,9 @@ Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-
 
 - [US state lactation room requirements and the airport FAM Act](https://www.mobilex-pod.com/2026/12/02/us-state-lactation-room-laws-fam-act-pod-guide/)
 - [Sensory-friendly acoustic office pods for neuro-inclusive workplaces](https://www.mobilex-pod.com/2026/12/02/neurodiversity-sensory-friendly-acoustic-office-pods-guide/)
+
+## Japanese procurement guides
+
+- [Japan procurement hub](https://www.mobilex-pod.com/ja/)
+- [Office acoustic booths for Japan](https://www.mobilex-pod.com/ja/office-pod-bouon-booth/)
+- [Freestanding lactation pods for Japan](https://www.mobilex-pod.com/ja/junyushitsu-pod/)
