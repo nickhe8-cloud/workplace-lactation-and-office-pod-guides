@@ -1,0 +1,5 @@
+site_name: MobileX POD Procurement Reference
+nav:
+  - Procurement reference: index.md
+markdown_extensions:
+  - tables
