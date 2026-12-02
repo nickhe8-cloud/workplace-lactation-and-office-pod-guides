@@ -104,3 +104,8 @@ Compare the five-year cost of four enclosed rooms in the [office pod vs. drywall
 ### Wheelchair-accessible office and lactation pods
 
 Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/wheelchair-accessible-pod-cad-clearance-checklist.pdf) to mark the door opening, ramp landing and turning space with the furniture in place. The [accessible pod buying guide](https://www.mobilex-pod.com/2026/12/02/ada-wheelchair-accessible-office-lactation-pod-guide/) explains each drawing check.
+
+## Lactation facilities and sensory-friendly office design
+
+- [US state lactation room requirements and the airport FAM Act](https://www.mobilex-pod.com/2026/12/02/us-state-lactation-room-laws-fam-act-pod-guide/)
+- [Sensory-friendly acoustic office pods for neuro-inclusive workplaces](https://www.mobilex-pod.com/2026/12/02/neurodiversity-sensory-friendly-acoustic-office-pods-guide/)
