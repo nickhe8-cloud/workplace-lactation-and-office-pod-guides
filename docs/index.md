@@ -50,3 +50,7 @@ Start with the route from the corridor to the seat, the privacy latch and access
 ## Reuse
 
 MobileX POD licenses its original procurement documentation and checklists in this repository under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). When sharing or adapting the material, credit MobileX POD, link to the license and identify your changes.
+
+### Wheelchair-accessible office and lactation pods
+
+Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/wheelchair-accessible-pod-cad-clearance-checklist.pdf) to mark the door opening, ramp landing and turning space with the furniture in place. The [accessible pod buying guide](https://www.mobilex-pod.com/2026/12/02/ada-wheelchair-accessible-office-lactation-pod-guide/) explains each drawing check.
