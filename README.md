@@ -96,3 +96,7 @@ Compare the five-year cost of four enclosed rooms in the [office pod vs. drywall
 
 - [Office pod ventilation, CO₂ and fan noise](https://www.mobilex-pod.com/2026/12/02/office-pod-ventilation-co2-fan-noise-guide/)
 - [Wheelchair-accessible office and lactation pods](https://www.mobilex-pod.com/2026/12/02/ada-wheelchair-accessible-office-lactation-pod-guide/)
+
+## Telehealth consultation rooms
+
+- [Telehealth pods for employers, pharmacies and campuses](https://www.mobilex-pod.com/2026/12/02/employer-pharmacy-campus-telehealth-pod-privacy-setup-guide/)
