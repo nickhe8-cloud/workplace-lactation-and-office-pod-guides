@@ -65,3 +65,7 @@ Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-
 - [Japan procurement hub](https://www.mobilex-pod.com/ja/)
 - [Office acoustic booths for Japan](https://www.mobilex-pod.com/ja/office-pod-bouon-booth/)
 - [Freestanding lactation pods for Japan](https://www.mobilex-pod.com/ja/junyushitsu-pod/)
+
+## Office build-out budgeting
+
+- [Compare office pods and drywall over a five-year lease](https://www.mobilex-pod.com/office-pod-vs-drywall-roi-calculator/)
