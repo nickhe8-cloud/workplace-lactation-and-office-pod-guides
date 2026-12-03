@@ -69,3 +69,9 @@ Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-
 ## Office build-out budgeting
 
 - [Compare office pods and drywall over a five-year lease](https://www.mobilex-pod.com/office-pod-vs-drywall-roi-calculator/)
+
+## Korean procurement guides
+
+- [Korea procurement hub](https://www.mobilex-pod.com/ko/)
+- [Office acoustic booths for Korea](https://www.mobilex-pod.com/ko/office-pod-bangeum-booth/)
+- [Freestanding lactation pods for Korea](https://www.mobilex-pod.com/ko/suyusil-pod/)
