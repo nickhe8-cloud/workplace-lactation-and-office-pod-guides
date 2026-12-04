@@ -162,3 +162,9 @@ Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.c
 ## Buyer planning tools and printable checklists
 
 - [Buyer Planning Toolkit for office and lactation pods](https://www.mobilex-pod.com/buyer-toolkit/)
+
+## Planning pod installation and public lactation spaces
+
+- [Freight elevator, floor load and relocation guide](https://www.mobilex-pod.com/2026/12/04/office-pod-elevator-floor-load-relocation-guide/)
+- [University, public library and municipal lactation pod guide](https://www.mobilex-pod.com/2026/12/04/university-library-municipal-lactation-pod-guide/)
+- [Freight elevator and floor load installation checklist (one-page PDF)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/office-pod-elevator-floor-load-installation-checklist.pdf)
