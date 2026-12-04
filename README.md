@@ -154,3 +154,7 @@ Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-
 - [Danish procurement hub](https://www.mobilex-pod.com/da/)
 - [Danish office pod guide](https://www.mobilex-pod.com/da/lydisoleret-telefonboks-kontor/)
 - [Danish lactation pod guide](https://www.mobilex-pod.com/da/ammerum-podd/)
+
+## Planning a mixed 40HQ shipment
+
+Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.com/40hq-container-mix-ddp-planner/) to compare mixed loads of office and lactation pods, estimate landed costs by destination, and check how many MP1 booths fit in the remaining space.
