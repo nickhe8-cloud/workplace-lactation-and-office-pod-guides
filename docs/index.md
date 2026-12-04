@@ -87,3 +87,8 @@ Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-
 - [Swedish procurement hub](https://www.mobilex-pod.com/sv/)
 - [Office acoustic booths for Sweden](https://www.mobilex-pod.com/sv/ljudisolerad-telefonhytt-kontor/)
 - [Freestanding lactation pods for Sweden](https://www.mobilex-pod.com/sv/amningsrum-podd/)
+
+## Comparing office and lactation pod bids
+
+- [Office and lactation pod RFP / RFQ specification guide](https://www.mobilex-pod.com/2026/12/04/office-pod-lactation-pod-rfp-rfq-specification-bid-scoring-guide/)
+- [Printable 100-point bid scorecard (PDF, one page)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/office-and-lactation-pod-rfq-bid-scorecard.pdf)
