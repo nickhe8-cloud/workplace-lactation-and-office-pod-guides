@@ -131,3 +131,9 @@ Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-
 - [Portugal and Brazil procurement hub](https://www.mobilex-pod.com/pt/)
 - [Office acoustic booths for Portugal and Brazil](https://www.mobilex-pod.com/pt/cabine-acustica-escritorio/)
 - [Freestanding lactation pods for Portugal and Brazil](https://www.mobilex-pod.com/pt/cabine-amamentacao/)
+
+## Swedish procurement guides
+
+- [Swedish procurement hub](https://www.mobilex-pod.com/sv/)
+- [Office acoustic booths for Sweden](https://www.mobilex-pod.com/sv/ljudisolerad-telefonhytt-kontor/)
+- [Freestanding lactation pods for Sweden](https://www.mobilex-pod.com/sv/amningsrum-podd/)
