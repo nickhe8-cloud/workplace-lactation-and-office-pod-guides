@@ -174,3 +174,10 @@ Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.c
 - [Finnish buyer hub](https://www.mobilex-pod.com/fi/)
 - [Office pods in Finland](https://www.mobilex-pod.com/fi/aanieristetty-puhelinkoppi-toimisto/)
 - [Lactation pods in Finland](https://www.mobilex-pod.com/fi/imetystila-imetyskoppi/)
+
+## North American office pod and lactation room planning
+
+- [US office pod alternatives: Framery, ROOM, Zenbooth and TalkBox](https://www.mobilex-pod.com/2026/12/05/framery-room-zenbooth-talkbox-us-office-pod-alternatives-guide/)
+- [Mamava alternatives for US workplaces and public facilities](https://www.mobilex-pod.com/2026/12/05/mamava-alternatives-modular-lactation-pod-comparison-guide/)
+- [Office pod and lactation room headcount ratios and floor plans](https://www.mobilex-pod.com/2026/12/05/office-pod-lactation-room-headcount-ratio-floorplan-guide/)
+- [One-page headcount and floor plan cheat sheet (PDF)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/workplace-pod-headcount-ratio-floorplan-cheat-sheet.pdf)
