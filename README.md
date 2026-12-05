@@ -181,3 +181,18 @@ Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.c
 - [Mamava alternatives for US workplaces and public facilities](https://www.mobilex-pod.com/2026/12/05/mamava-alternatives-modular-lactation-pod-comparison-guide/)
 - [Office pod and lactation room headcount ratios and floor plans](https://www.mobilex-pod.com/2026/12/05/office-pod-lactation-room-headcount-ratio-floorplan-guide/)
 - [One-page headcount and floor plan cheat sheet (PDF)](https://www.mobilex-pod.com/wp-content/uploads/2026/12/workplace-pod-headcount-ratio-floorplan-cheat-sheet.pdf)
+
+## Office and lactation pod planning guides for Czechia, Thailand, Vietnam and Indonesia
+
+- [Czechia — buyer hub](https://www.mobilex-pod.com/cs/)
+- [Czechia — office pods](https://www.mobilex-pod.com/cs/akusticka-telefonni-budka-kancelar/)
+- [Czechia — lactation pods](https://www.mobilex-pod.com/cs/kojici-kabina-mistnost/)
+- [Thailand — buyer hub](https://www.mobilex-pod.com/th/)
+- [Thailand — office pods](https://www.mobilex-pod.com/th/office-pod-hong-gan-siang/)
+- [Thailand — lactation pods](https://www.mobilex-pod.com/th/hong-hai-nom-pod/)
+- [Vietnam — buyer hub](https://www.mobilex-pod.com/vi/)
+- [Vietnam — office pods](https://www.mobilex-pod.com/vi/booth-cach-am-van-phong/)
+- [Vietnam — lactation pods](https://www.mobilex-pod.com/vi/phong-vat-sua-pod/)
+- [Indonesia — buyer hub](https://www.mobilex-pod.com/id/)
+- [Indonesia — office pods](https://www.mobilex-pod.com/id/bilik-kedap-suara-kantor/)
+- [Indonesia — lactation pods](https://www.mobilex-pod.com/id/ruang-laktasi-pod/)
