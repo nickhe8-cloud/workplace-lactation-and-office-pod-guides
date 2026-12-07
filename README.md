@@ -196,3 +196,5 @@ Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.c
 - [Indonesia — buyer hub](https://www.mobilex-pod.com/id/)
 - [Indonesia — office pods](https://www.mobilex-pod.com/id/bilik-kedap-suara-kantor/)
 - [Indonesia — lactation pods](https://www.mobilex-pod.com/id/ruang-laktasi-pod/)
+
+[Speech privacy for confidential HR, legal and healthcare administration calls](https://www.mobilex-pod.com/2026/12/07/confidential-hr-hipaa-legal-calls-acoustic-office-pod-privacy-guide/) · Four common leakage paths, a six-digit listening check at 1 and 2 metres, and a model-by-model budget.
