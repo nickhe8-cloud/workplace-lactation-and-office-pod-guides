@@ -199,3 +199,4 @@ Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.c
 
 [Speech privacy for confidential HR, legal and healthcare administration calls](https://www.mobilex-pod.com/2026/12/07/confidential-hr-hipaa-legal-calls-acoustic-office-pod-privacy-guide/) · Four common leakage paths, a six-digit listening check at 1 and 2 metres, and a model-by-model budget.
 - [Office pod delivery and installation quote checklist: freight, site access and handover](https://www.mobilex-pod.com/2026/12/07/office-pod-delivery-installation-quote-hidden-fees-checklist/)
+- [Single-Person Office Phone Booths for Video Calls — microphone, lighting, wireless and ventilation checks](https://www.mobilex-pod.com/2026/12/09/single-person-office-phone-booth-video-calls-echo-lighting-wifi-guide/)
