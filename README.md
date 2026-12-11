@@ -200,3 +200,10 @@ Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.c
 [Speech privacy for confidential HR, legal and healthcare administration calls](https://www.mobilex-pod.com/2026/12/07/confidential-hr-hipaa-legal-calls-acoustic-office-pod-privacy-guide/) · Four common leakage paths, a six-digit listening check at 1 and 2 metres, and a model-by-model budget.
 - [Office pod delivery and installation quote checklist: freight, site access and handover](https://www.mobilex-pod.com/2026/12/07/office-pod-delivery-installation-quote-hidden-fees-checklist/)
 - [Single-Person Office Phone Booths for Video Calls — microphone, lighting, wireless and ventilation checks](https://www.mobilex-pod.com/2026/12/09/single-person-office-phone-booth-video-calls-echo-lighting-wifi-guide/)
+
+
+## A reproducible four-booth freight comparison
+
+Use two MP1 booths, one MP1+ and one furnished MP2 as the test order. The equipment subtotal is USD 7,170 EXW. Keep the quantities and furniture the same when you switch between the Gulf and Southeast Asia in the [40HQ mix planner](https://www.mobilex-pod.com/40hq-container-mix-ddp-planner/). Record the packed weight and volume, then ask for freight to the named port and delivery to the street address as separate figures.
+
+For the destination checks, use the [Dubai and Riyadh cost guide](https://www.mobilex-pod.com/2026/12/09/office-pod-cost-dubai-riyadh/) or the [Singapore and Malaysia cost guide](https://www.mobilex-pod.com/2026/12/10/office-pod-cost-singapore-malaysia/). Keep the finish specification with the order. For one [MP1 booth](https://www.mobilex-pod.com/mp1-phone-booth/), the front and rear door frames can share one RAL Classic colour and the left and right panels another. Once the codes are confirmed, this adds no paint charge or production time. Grey is the standard interior. Request a different interior colour separately. The [buyer toolkit](https://www.mobilex-pod.com/buyer-toolkit/) includes printable bid and delivery checklists.
