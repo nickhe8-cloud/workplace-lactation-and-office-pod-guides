@@ -108,3 +108,10 @@ Use the [one-page CAD clearance checklist (PDF)](https://www.mobilex-pod.com/wp-
 ## Planning a mixed 40HQ shipment
 
 Use the [40HQ Container Mix & DDP Landed Cost Planner](https://www.mobilex-pod.com/40hq-container-mix-ddp-planner/) to compare mixed loads of office and lactation pods, estimate landed costs by destination, and check how many MP1 booths fit in the remaining space.
+
+
+## From the showroom photo to a quote for your building
+
+Start with the [MP1 specification](https://www.mobilex-pod.com/mp1-phone-booth/) if you need one seat and a desk. You can order a single booth in your own finish. Send the four-digit RAL Classic code for the door frames and a second code for the side panels, or send a reference photo if you do not have codes yet. Confirming a different exterior finish adds no paint charge or production time. An alternative to the standard grey interior can be discussed for one booth.
+
+Next, give the carrier a destination it can actually price. A port quote for Jebel Ali leaves a different job for the fit-out team than delivery to a Riyadh office. The [Gulf guide](https://www.mobilex-pod.com/2026/12/09/office-pod-cost-dubai-riyadh/) sets out that handover. The [Singapore and Malaysia guide](https://www.mobilex-pod.com/2026/12/10/office-pod-cost-singapore-malaysia/) does the same for Singapore and the Port Klang route to Kuala Lumpur. Build the quantities in the [container planner](https://www.mobilex-pod.com/40hq-container-mix-ddp-planner/) and take the [receiving checklist](https://www.mobilex-pod.com/buyer-toolkit/) to the building manager before booking the lift.
