@@ -120,3 +120,7 @@ Next, give the carrier a destination it can actually price. A port quote for Jeb
 
 1. [Check the base, latch and door seals](https://www.mobilex-pod.com/2026/12/14/office-phone-booth-durability/). Ask the supplier to show three gentle closes in a single video and quote a replacement seal.
 2. [Compare the glazing options](https://www.mobilex-pod.com/2026/12/16/office-phone-booth-double-glazing/). Mark the door and rear wall separately on the quote, then check that the test report covers the same configuration.
+
+## Compare shipping weights
+
+[Check what each supplier weighed](https://www.mobilex-pod.com/2026/12/21/office-phone-booth-weight/). Use packed weights for the freight quote. For the booth itself, ask for the unpacked weight and confirm whether it includes the seat and desk.
