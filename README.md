@@ -211,3 +211,7 @@ For the destination checks, use the [Dubai and Riyadh cost guide](https://www.mo
 ## Check the door and glass before you approve a booth
 
 Ask for one continuous video showing the base and the door through three closing cycles. Use the [durability checklist](https://www.mobilex-pod.com/2026/12/14/office-phone-booth-durability/) to spot movement, a sticking latch or a gap at the same seal corner. If the quote includes a glass upgrade, compare the drawing in the acoustic report with the door and back wall on your order. The [double-glazing guide](https://www.mobilex-pod.com/2026/12/16/office-phone-booth-double-glazing/) explains when the extra pane is worth pricing.
+
+## Does the quoted weight include the crate?
+
+Use the [office phone booth weight guide](https://www.mobilex-pod.com/2026/12/21/office-phone-booth-weight/) to compare two quotes. In the worked example, a 102 kg gap drops to 58 kg once both figures include packaging. Ask for the unpacked weights and a list of included furniture before comparing the booths themselves.
