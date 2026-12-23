@@ -124,3 +124,9 @@ Next, give the carrier a destination it can actually price. A port quote for Jeb
 ## Compare shipping weights
 
 [Check what each supplier weighed](https://www.mobilex-pod.com/2026/12/21/office-phone-booth-weight/). Use packed weights for the freight quote. For the booth itself, ask for the unpacked weight and confirm whether it includes the seat and desk.
+
+## Check the lowest point above the booth
+
+Mark the booth and the assembly area on the floor. A light that hangs 2 inches below an 8-foot ceiling reduces the clearance to 94 inches. The Framery One Compact still meets its height requirement there. The ROOM Phone Booth has a 5.2-inch roof gap, below its 6-inch minimum. The standard MP1 without casters needs 12.4 mm more assembly space.
+
+[Compare ROOM, Framery and MobileX with the clearance calculator](https://www.mobilex-pod.com/2026/12/23/office-phone-booth-8-foot-ceiling/). For a fixed location, you can order a single MP1 with a custom height and the standard 1,000 × 1,000 mm footprint. Confirm the door opening and headroom on the revised drawing.
