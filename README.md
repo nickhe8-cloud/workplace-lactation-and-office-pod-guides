@@ -215,3 +215,9 @@ Ask for one continuous video showing the base and the door through three closing
 ## Does the quoted weight include the crate?
 
 Use the [office phone booth weight guide](https://www.mobilex-pod.com/2026/12/21/office-phone-booth-weight/) to compare two quotes. In the worked example, a 102 kg gap drops to 58 kg once both figures include packaging. Ask for the unpacked weights and a list of included furniture before comparing the booths themselves.
+
+## Will the booth fit below the light fixture?
+
+Measure from the finished floor to the lowest point over the installation area. A light hanging 2 inches below an 8-foot ceiling leaves 94 inches (2,387.6 mm). That is 12.4 mm less than the space required to assemble a standard MP1 without casters. If you cannot move the booth, MobileX can build one MP1 to a custom height while keeping its 1,000 × 1,000 mm footprint. Ask for the revised assembly clearance and interior headroom on the drawing.
+
+Use the [8-foot ceiling comparison and clearance calculator](https://www.mobilex-pod.com/2026/12/23/office-phone-booth-8-foot-ceiling/) to check ROOM Phone Booth, Framery One Compact and MobileX MP1 at your measured height.
