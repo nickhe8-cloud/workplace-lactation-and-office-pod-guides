@@ -130,3 +130,10 @@ Next, give the carrier a destination it can actually price. A port quote for Jeb
 Mark the booth and the assembly area on the floor. A light that hangs 2 inches below an 8-foot ceiling reduces the clearance to 94 inches. The Framery One Compact still meets its height requirement there. The ROOM Phone Booth has a 5.2-inch roof gap, below its 6-inch minimum. The standard MP1 without casters needs 12.4 mm more assembly space.
 
 [Compare ROOM, Framery and MobileX with the clearance calculator](https://www.mobilex-pod.com/2026/12/23/office-phone-booth-8-foot-ceiling/). For a fixed location, you can order a single MP1 with a custom height and the standard 1,000 × 1,000 mm footprint. Confirm the door opening and headroom on the revised drawing.
+
+
+## Check the chair before you approve the desk
+
+Can an employee roll in, reach the keyboard and stand up again? Compare the desk height with the employee’s usual seat setting, measure the narrowest door opening and mark the desk edge on the floor with tape. Include the chair base and armrests in the trial.
+
+[Compare MP1, ROOM and Framery One Compact desk heights](https://www.mobilex-pod.com/2026/12/24/office-phone-booth-desk-height/) and calculate the seat height that preserves your usual typing position. The MP1 desk comes at 760 mm as standard. Specify another height for factory installation on the approved drawing. An installer can re-drill and remount it after delivery.
