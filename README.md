@@ -221,3 +221,10 @@ Use the [office phone booth weight guide](https://www.mobilex-pod.com/2026/12/21
 Measure from the finished floor to the lowest point over the installation area. A light hanging 2 inches below an 8-foot ceiling leaves 94 inches (2,387.6 mm). That is 12.4 mm less than the space required to assemble a standard MP1 without casters. If you cannot move the booth, MobileX can build one MP1 to a custom height while keeping its 1,000 × 1,000 mm footprint. Ask for the revised assembly clearance and interior headroom on the drawing.
 
 Use the [8-foot ceiling comparison and clearance calculator](https://www.mobilex-pod.com/2026/12/23/office-phone-booth-8-foot-ceiling/) to check ROOM Phone Booth, Framery One Compact and MobileX MP1 at your measured height.
+
+
+## Will your existing chair work in the booth?
+
+Measure the gap between the seat and the desktop where you normally type. A 460 mm seat leaves a 300 mm gap under the standard 760 mm MP1 desktop. The same chair leaves a 560 mm gap in the Framery One Compact and 627 mm in the ROOM Phone Booth. Check the armrests against the lowest desk bracket and allow room to roll back.
+
+Use the [desk and chair height calculator](https://www.mobilex-pod.com/2026/12/24/office-phone-booth-desk-height/) before approving the drawing. MobileX can pre-drill and install the MP1 desk at your chosen height. An installer can also drill new mounting holes and reposition the desk on site.
