@@ -137,3 +137,10 @@ Mark the booth and the assembly area on the floor. A light that hangs 2 inches b
 Can an employee roll in, reach the keyboard and stand up again? Compare the desk height with the employee’s usual seat setting, measure the narrowest door opening and mark the desk edge on the floor with tape. Include the chair base and armrests in the trial.
 
 [Compare MP1, ROOM and Framery One Compact desk heights](https://www.mobilex-pod.com/2026/12/24/office-phone-booth-desk-height/) and calculate the seat height that preserves your usual typing position. The MP1 desk comes at 760 mm as standard. Specify another height for factory installation on the approved drawing. An installer can re-drill and remount it after delivery.
+
+
+## Mark each booth’s rear panel on the floor plan
+
+In a quiet factory room, we compared two booths of the same model, one with a solid back and one with a glass back. We couldn’t hear the speaker from behind either booth. The meter readings included fan and room noise, so they cannot establish how much sound the panel alone blocked. Repeat the listening check at the nearest desk and compare a short call recording from inside each booth.
+
+Use the [office pod back panel guide](https://www.mobilex-pod.com/2026/12/28/office-pod-glass-vs-solid-back-panel/) to specify each position on a single order of MP1, MP1+ and MP2 pods. Choose a solid back beside a cart route, clear glass to preserve a window view, or glass with a frosted band at screen height.

@@ -228,3 +228,10 @@ Use the [8-foot ceiling comparison and clearance calculator](https://www.mobilex
 Measure the gap between the seat and the desktop where you normally type. A 460 mm seat leaves a 300 mm gap under the standard 760 mm MP1 desktop. The same chair leaves a 560 mm gap in the Framery One Compact and 627 mm in the ROOM Phone Booth. Check the armrests against the lowest desk bracket and allow room to roll back.
 
 Use the [desk and chair height calculator](https://www.mobilex-pod.com/2026/12/24/office-phone-booth-desk-height/) before approving the drawing. MobileX can pre-drill and install the MP1 desk at your chosen height. An installer can also drill new mounting holes and reposition the desk on site.
+
+
+## Should an office pod have a glass or solid back?
+
+If book carts pass behind the booth, a solid back blocks the view from the aisle and keeps a pane of glass out of the cart route. If the booth sits between a window and a row of desks, check how much daylight a solid panel would block. Where a screen needs shielding, mark the height of a frosted band on the drawing.
+
+[Compare glass and solid back panels for office pods](https://www.mobilex-pod.com/2026/12/28/office-pod-glass-vs-solid-back-panel/). The guide explains why the microphone can pick up a hollow sound between two glass surfaces. It also shows how to check speech privacy from the nearest occupied seat before ordering a row of pods.
