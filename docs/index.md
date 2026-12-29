@@ -144,3 +144,9 @@ Can an employee roll in, reach the keyboard and stand up again? Compare the desk
 In a quiet factory room, we compared two booths of the same model, one with a solid back and one with a glass back. We couldn’t hear the speaker from behind either booth. The meter readings included fan and room noise, so they cannot establish how much sound the panel alone blocked. Repeat the listening check at the nearest desk and compare a short call recording from inside each booth.
 
 Use the [office pod back panel guide](https://www.mobilex-pod.com/2026/12/28/office-pod-glass-vs-solid-back-panel/) to specify each position on a single order of MP1, MP1+ and MP2 pods. Choose a solid back beside a cart route, clear glass to preserve a window view, or glass with a frosted band at screen height.
+
+## Plan the move around the largest piece
+
+Will the door frame turn into the freight elevator? On a standard MobileX booth, the glass stays in its metal frame during a move. Give the mover the outside dimensions of the framed assembly, including protective packing.
+
+[Who Can Take Your Office Phone Booth Apart in Three Years?](https://www.mobilex-pod.com/2026/12/29/office-phone-booth-disassembly-relocation/) includes a handover card you can copy or print for each booth. Record the largest packed piece, the hardware bag ID and the person responsible for reassembly.
