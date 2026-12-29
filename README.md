@@ -235,3 +235,9 @@ Use the [desk and chair height calculator](https://www.mobilex-pod.com/2026/12/2
 If book carts pass behind the booth, a solid back blocks the view from the aisle and keeps a pane of glass out of the cart route. If the booth sits between a window and a row of desks, check how much daylight a solid panel would block. Where a screen needs shielding, mark the height of a frosted band on the drawing.
 
 [Compare glass and solid back panels for office pods](https://www.mobilex-pod.com/2026/12/28/office-pod-glass-vs-solid-back-panel/). The guide explains why the microphone can pick up a hollow sound between two glass surfaces. It also shows how to check speech privacy from the nearest occupied seat before ordering a row of pods.
+
+## What should the next crew find in the hardware bag?
+
+Label one bag per booth and keep the desk fittings separate. A standard MobileX booth has six main panels. Count 12 identical frame screws for an MP1, MP1+ or MP2, and 16 for an MP3. One hex key fits all the frame screws.
+
+Use the [office phone booth relocation guide and printable handover card](https://www.mobilex-pod.com/2026/12/29/office-phone-booth-disassembly-relocation/) to record the count at both sites and tell the next crew where to find the tool, drawings and assembly video.
